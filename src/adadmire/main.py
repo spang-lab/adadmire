@@ -513,6 +513,9 @@ def impute(X, D, levels, lambda_seq, oIterations=10000, oTol=1e-6):
         MSE_seq = np.append(MSE_seq, MSE)
         lam_opt = lambda_seq_t
         j = j+1
+    if (np.size(lambda_seq) == 1):  # in case only one lambda_seq submitted
+        X_hat_old = np.copy(X_hat)
+        D_hat_old = np.copy(D_hat)
     ind_cont = np.where(np.isnan(X))
     ind_disc = np.where(np.isnan(D))
     X_imp = np.copy(X)
@@ -575,6 +578,7 @@ def admire(X, D, levels, lam, oIterations=10000, oTol=1e-6, t=0.05):
     # correct D
     D_cor = np.copy(D)
     levelSum = np.cumsum(levels)
+    levelSum = np.insert(levelSum, 0, 0)
     for i in range(n_disc):
         d_h = d_hat[position_disc[0, i], :]
         d_old = D[position_disc[0, i], :]
