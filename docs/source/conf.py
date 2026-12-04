@@ -63,3 +63,7 @@ html_theme_options = {}
 # relative to this directory. They are copied after the builtin static files, so
 # a file named "default.css" will overwrite the builtin "default.css".
 html_static_path = ['_static']
+
+# The logo is shown at the top of the sidebar, the favicon in the browser tab.
+html_logo = '_static/logo.svg'
+html_favicon = '_static/favicon.png'

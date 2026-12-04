@@ -4,7 +4,7 @@
 [![Python Versions](https://img.shields.io/pypi/pyversions/adadmire.svg?label=Python)](https://pypi.org/project/adadmire/)
 [![PyPI Downloads](https://static.pepy.tech/badge/adadmire/month)](https://pepy.tech/project/adadmire)
 
-# adadmire
+# adadmire <img src="https://raw.githubusercontent.com/spang-lab/adadmire/main/docs/source/_static/logo.png" alt="" align="right" height="138" />
 
 <!-- ATTENTION: this file is displayed not only on GitHub, but also on PyPI, so no links relative to files in the repo must be used -->
 
